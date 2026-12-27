@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/*.json
+outputs/*.jsonl
+!outputs/.gitkeep
+!outputs/author_round1_reference.json
+.ipynb_checkpoints/
+*.egg-info/
+.python-version
