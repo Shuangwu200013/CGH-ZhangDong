@@ -1,0 +1,42 @@
+{
+  "source": "Saved outputs from the author's public notebook chemist_guided_human_ai_workflow.ipynb",
+  "repo": "https://github.com/Hans-12138/Chemist-Guided-Human-AI-Workflow-for-Covalent-Organic-Framework-Synthesis",
+  "tappy_4f_query": "1,3,6,8-Tetrakis(4-aminophenyl)pyrene (TAPPy) + 2',3',5',6'-Tetrafluorobiphenyl-4,4'-dicarbaldehyde",
+  "tappy_4f_round1": [
+    {"exp_id": "R1-E01", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E02", "solvent_system": "1,4-dioxane/mesitylene", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E03", "solvent_system": "mesitylene/benzyl alcohol", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E04", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "3:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E05", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:3 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E06", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 3.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E07", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 9.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E08", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E09", "solvent_system": "1,4-dioxane/mesitylene", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E10", "solvent_system": "1,4-dioxane/mesitylene", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 3.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72}
+  ],
+  "tappy_8f_query": "1,3,6,8-Tetrakis(4-aminophenyl)pyrene (TAPPy) + 2,2',3,3',5,5',6,6'-Octafluoro-4,4'-biphenyldicarboxaldehyde",
+  "tappy_8f_round1": [
+    {"exp_id": "R1-E01", "solvent_system": "mesitylene/1,4-dioxane", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E02", "solvent_system": "mesitylene/1,4-dioxane", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 3.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E03", "solvent_system": "mesitylene/1,4-dioxane", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E04", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E05", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 3.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E06", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E07", "solvent_system": "anisole/1,4-dioxane", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E08", "solvent_system": "anisole/1,4-dioxane", "solvent_detail": "1:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 3.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E09", "solvent_system": "mesitylene/1,4-dioxane", "solvent_detail": "2:1 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R1-E10", "solvent_system": "mesitylene/1,4-dioxane", "solvent_detail": "1:2 v/v", "catalyst": "Aqueous Acetic Acid", "catalyst_detail": "0.1 mL 6.0 M Aqueous Acetic Acid", "temperature_C": 120, "time_h": 72}
+  ],
+  "tappy_8f_round2": [
+    {"exp_id": "R2-E01", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R2-E02", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.05 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R2-E03", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.2 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R2-E04", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "2:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R2-E05", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:2 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R2-E06", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 130, "time_h": 72},
+    {"exp_id": "R2-E07", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 110, "time_h": 72},
+    {"exp_id": "R2-E08", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 120, "time_h": 120},
+    {"exp_id": "R2-E09", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "2:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.2 mL 1.0 M TFA", "temperature_C": 120, "time_h": 72},
+    {"exp_id": "R2-E10", "solvent_system": "o-dichlorobenzene/n-butanol", "solvent_detail": "1:1 v/v", "catalyst": "Trifluoroacetic Acid", "catalyst_detail": "0.1 mL 1.0 M TFA", "temperature_C": 130, "time_h": 120}
+  ]
+}
